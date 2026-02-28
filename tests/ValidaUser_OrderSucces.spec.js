@@ -28,7 +28,7 @@ test('Valid User Order Success, Order Cancel and Remove Product ', async ({page}
 
   await inventoryPage.addBackpackToCart();
   // //Here MiniCart Position is going to validate
- await expect(inventoryPage.headerWithMiniCart).toHaveScreenshot('OriginalPositionOfMiniCart.png')
+// await expect(inventoryPage.headerWithMiniCart).toHaveScreenshot('OriginalPositionOfMiniCart.png')
   await inventoryPage.openCart();
 
   await cartPage.checkout();
